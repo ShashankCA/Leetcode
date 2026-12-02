@@ -1,6 +1,5 @@
 class Solution(object):
     def singleNumber(self, nums):
-        ans = 0
-        for num in nums:
-            ans = ans ^ num
-        return ans
+        for i in nums:
+            if nums.count(i) == 1:
+                return i
