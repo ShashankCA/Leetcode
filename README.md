@@ -117,6 +117,7 @@
 | [2544-alternating-digit-sum](https://github.com/ShashankCA/Leetcode/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/ShashankCA/Leetcode/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [2652-sum-multiples](https://github.com/ShashankCA/Leetcode/tree/main/2652-sum-multiples/) | Easy |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/ShashankCA/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
