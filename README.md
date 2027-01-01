@@ -54,6 +54,7 @@
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ShashankCA/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/ShashankCA/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/ShashankCA/Leetcode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/ShashankCA/Leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,6 +191,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/ShashankCA/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ShashankCA/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/ShashankCA/Leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/ShashankCA/Leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -277,6 +279,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/ShashankCA/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShashankCA/Leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/ShashankCA/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/ShashankCA/Leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
